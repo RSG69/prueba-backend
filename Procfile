@@ -1,2 +1,2 @@
-web: reflex run --backend-only --port $PORT
+web: python main.py --backend-only
    
